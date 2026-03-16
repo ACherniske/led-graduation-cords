@@ -7,7 +7,7 @@
 	(title_block
 		(title "LED Graduation Cords")
 		(date "3/15/26")
-		(rev "1")
+		(rev "2")
 		(company "Aiden Cherniske")
 	)
 	(lib_symbols
